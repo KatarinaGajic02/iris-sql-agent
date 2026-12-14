@@ -1,0 +1,7 @@
+langchain
+langgraph
+langchain-anthropic
+python-dotenv
+streamlit
+pandas
+openpyxl

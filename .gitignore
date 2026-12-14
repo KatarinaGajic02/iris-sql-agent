@@ -1,0 +1,7 @@
+.env
+iris.db
+kupci_mapa.csv
+*.xlsx
+.venv/
+__pycache__/
+rezultati/
